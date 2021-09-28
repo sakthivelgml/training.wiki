@@ -7,3 +7,9 @@
 3. Kanban Basic Need
 4. How to do update of work using Agile
 5. Dynamic Generate PDF
+
+#### Date: 28.09.21 Time: 7PM
+
+1. Top 3 CMS from the category based on languages
+2. Sudo code for dynamic Generate PDF
+3. Changing port for Xampp.
