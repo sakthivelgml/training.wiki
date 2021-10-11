@@ -13,3 +13,12 @@
 1. Top 3 CMS from the category based on languages
 2. Sudo code for dynamic Generate PDF
 3. Changing port for Xampp.
+
+#### Date: 01.10.21 Time: 1:30PM
+
+1. Converting the task into website
+
+#### Date: 11.10.21 Time: 1:30PM
+
+1. Converting the task into website
+2. Adding domain names according to my project.
