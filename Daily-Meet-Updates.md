@@ -15,3 +15,16 @@
 
 1. Installed WordPress.
 2. Review On dynamic pdf generation analysis.
+
+#### Date: 01.10.21 Time: 1:30pm
+
+### **Topics Discussed**
+
+1. Review On dynamic pdf generation.
+2. Converting the tasks into a website.
+
+#### Date: 11.10.21 Time: 6pm
+
+### **Topics Discussed**
+
+1. Removal of errors.
