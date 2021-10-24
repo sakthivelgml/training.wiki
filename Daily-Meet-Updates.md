@@ -28,3 +28,12 @@
 ### **Topics Discussed**
 
 1. Removal of errors.
+
+
+#### Date: 24.10.21 Time: 6:45pm
+
+### **Topics Discussed**
+
+1. Process flow discussion.
+2. Rectification of errors.
+3. Introduction about BootStrap.
