@@ -16,9 +16,18 @@
 
 #### Date: 01.10.21 Time: 1:30PM
 
-1. Converting the task into website
+1. Converting the task into a website
 
 #### Date: 11.10.21 Time: 1:30PM
 
 1. Converting the task into website
 2. Adding domain names according to my project.
+
+#### Date: 24.10.21 Time: 6:45PM
+
+1. Website page alignment.
+2. Login page creation. 
+
+#### Date: 27.10.21 Time: 6:30PM
+
+1. Completion of details input.
