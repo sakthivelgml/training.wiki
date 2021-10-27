@@ -36,4 +36,12 @@
 
 1. Process flow discussion.
 2. Rectification of errors.
+
+
+#### Date: 27.10.21 Time: 6:30pm
+
+### **Topics Discussed**
+
+1. Process flow doubts discussion.
+2. Login Page checkup.
 3. Introduction about BootStrap.
